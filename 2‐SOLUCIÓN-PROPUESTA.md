@@ -109,4 +109,6 @@ CalculadorIndice → SistemaPrincipal : nivel
 SistemaPrincipal → SistemaAlerta : activar()
 SistemaPrincipal → PantallaLCD : mostrarDatos()
 
-(Súbelo como imagen UML).
+
+<img width="1536" height="1024" alt="image2222" src="https://github.com/user-attachments/assets/c694231c-03f9-4a20-ab8d-f0cecda22e20" />
+
