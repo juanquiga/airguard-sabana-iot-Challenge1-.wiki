@@ -37,3 +37,76 @@ El sistema opera sin conexión a internet, realizando todo el procesamiento loca
 
 ### Escalabilidad
 - Posibilidad futura de agregar conectividad o almacenamiento de datos.
+
+Arquitectura del Sistema
+
+Diagrama de Bloques Hardware
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be15c741-a83e-4f1c-b77f-996b9b9295a0" />
+
+
+Descripción:
+Los sensores envían datos al ESP32. El microcontrolador procesa la información y activa dispositivos de salida como LCD, LED RGB, NeoPixel y buzzer.
+
+##Diagrama de Bloques Software
+
+(SUBIR la imagen que ya generamos)
+
+Flujo:
+	1.	Lectura de sensores
+	2.	Normalización
+	3.	Cálculo del índice
+	4.	Clasificación
+	5.	Activación de alertas
+	6.	Visualización
+
+────────────────────────
+
+##Diagrama de Clases
+
+Estructura propuesta:
+
+Clase Sensor
+	•	leer()
+	•	obtenerValor()
+
+Clase SensorGas hereda Sensor
+Clase SensorParticulas hereda Sensor
+Clase SensorAmbiental hereda Sensor
+
+Clase CalculadorIndice
+	•	normalizar()
+	•	calcularIndice()
+	•	clasificar()
+
+Clase SistemaAlerta
+	•	activarLED()
+	•	activarBuzzer()
+
+Clase PantallaLCD
+	•	mostrarDatos()
+
+Clase SistemaPrincipal
+	•	setup()
+	•	loop()
+	•	ejecutarCiclo()
+
+Relaciones:
+SistemaPrincipal usa sensores, CalculadorIndice, SistemaAlerta y PantallaLCD.
+
+(Te recomiendo generar este diagrama en draw.io o Lucidchart y subir imagen).
+
+────────────────────────
+
+## Diagrama de Secuencia
+
+Flujo principal:
+
+SistemaPrincipal → Sensor : leer()
+Sensor → SistemaPrincipal : valor
+SistemaPrincipal → CalculadorIndice : calcularIndice()
+CalculadorIndice → SistemaPrincipal : nivel
+SistemaPrincipal → SistemaAlerta : activar()
+SistemaPrincipal → PantallaLCD : mostrarDatos()
+
+(Súbelo como imagen UML).
