@@ -10,7 +10,7 @@ Este sistema no pretende reemplazar estaciones certificadas, sino demostrar la v
 
 ---
 
-## 🎯 Motivación
+##  Motivación
 
 En regiones con actividad industrial y tráfico vehicular, la calidad del aire puede variar significativamente. 
 
