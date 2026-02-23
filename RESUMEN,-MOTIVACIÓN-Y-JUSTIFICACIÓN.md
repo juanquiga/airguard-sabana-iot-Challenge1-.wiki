@@ -1,6 +1,6 @@
 # Resumen, Motivación y Justificación
 
-## 📝 Resumen General
+##  Resumen General
 
 El proyecto consiste en el desarrollo de un prototipo funcional basado en ESP32 capaz de medir variables ambientales y calcular un Índice de Riesgo Ambiental (IRA). 
 
