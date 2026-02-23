@@ -62,7 +62,7 @@ Flujo:
 
 ────────────────────────
 
-##Diagrama de Clases
+## Diagrama de Clases
 
 Estructura propuesta:
 
@@ -94,7 +94,8 @@ Clase SistemaPrincipal
 Relaciones:
 SistemaPrincipal usa sensores, CalculadorIndice, SistemaAlerta y PantallaLCD.
 
-(Te recomiendo generar este diagrama en draw.io o Lucidchart y subir imagen).
+<img width="1536" height="1024" alt="image3333" src="https://github.com/user-attachments/assets/0acef249-ba0e-4eca-9af2-fe326fe86799" />
+
 
 ────────────────────────
 
