@@ -46,7 +46,7 @@ Diagrama de Bloques Hardware
 Descripción:
 Los sensores envían datos al ESP32. El microcontrolador procesa la información y activa dispositivos de salida como LCD, LED RGB, NeoPixel y buzzer.
 
-##Diagrama de Bloques Software
+## Diagrama de Bloques Software
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be15c741-a83e-4f1c-b77f-996b9b9295a0" />
 
