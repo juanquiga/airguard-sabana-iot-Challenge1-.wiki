@@ -10,9 +10,6 @@ Las variables de partículas y gases fueron simuladas mediante potenciómetros, 
 
 ## Escenarios Evaluados
 
-- Valores bajos → Nivel Verde.
-- Valores intermedios → Nivel Amarillo.
-- Alta humedad y partículas elevadas → Nivel Naranja.
-- Valores críticos → Nivel Rojo.
+Muestra en la pantalla LCD los valores para en si ver los datos del aire y asi avisarnos con el buzzer si esta denso o ya de por si contaminado 
 
 El sistema respondió coherentemente ante los diferentes escenarios.
