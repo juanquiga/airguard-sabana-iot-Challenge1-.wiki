@@ -12,7 +12,7 @@
 
 
 
- ## Definición de Rangos para la Clasificación de la Calidad del Aire
+ ## Definición de Rangos para la Clasificación de la Calidad del Aire (ICA)
 
 El sistema clasifica la calidad del aire en tres niveles: Normal, Contaminado (Aire Denso) y Peligro (Alta Contaminación). Esta clasificación se basa en los valores obtenidos de dos variables principales: el nivel de partículas (PM) y el nivel de gases contaminantes.
 
