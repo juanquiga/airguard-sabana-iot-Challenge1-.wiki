@@ -8,8 +8,6 @@ Componentes principales:
 - Sensor BME280
 - Dos entradas analógicas (simulación partículas y gases)
 - Pantalla LCD 16x2 I2C
-- LED RGB
-- Tira NeoPixel
 - Buzzer
 
 ### Flujo de Hardware
